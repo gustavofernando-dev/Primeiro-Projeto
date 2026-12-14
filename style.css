@@ -1,0 +1,28 @@
+body {
+  background: #373131;
+  color: white;
+  font-family: serif;
+  text-align: center;
+  
+}
+
+h1 {
+  color: #FF9500;
+  text-align: center;
+  margin: 20px;
+  display: inline-block;
+  border: 5px solid #3D3D40 ;
+}
+p {
+  text-align: center;
+  margin: 20px;
+  border: 2px solid #000000;
+  
+}
+
+img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  height: auto;
+}
