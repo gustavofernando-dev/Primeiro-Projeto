@@ -1,0 +1,48 @@
+body {
+  background: #373131;
+  color: white;
+  font-family: serif;
+  text-align: center;
+  
+}
+
+.descricao h1 {
+  color: #FF9500;
+  margin: 20px;
+  display: inline-block;
+  border: 5px solid #3D3D40 ;
+}
+.descricao p {
+  margin: 20px;
+  border: 2px solid #000000;
+  
+}
+
+img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  height: auto;
+}
+.chefe {
+  margin: 15px;
+  padding: 5px;
+}
+
+.chefe-um{
+  border: 3px solid #0015FE;
+  background: #5260FF;
+  color: #012F77;
+}
+
+.chefe-dois {
+  border: 3px solid #000000  ;
+  background: #ECECEC ;
+  color: #000;
+}
+
+.chefe-tres {
+  border: 3px solid #FFDD00 ;
+  background: #FFC05F ;
+  color: #705900;
+}
